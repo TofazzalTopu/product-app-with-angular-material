@@ -2,6 +2,21 @@
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.7.
 
+npm install -g @angular/cli
+ng new product-app
+cd product-app
+ng generate module product
+ng generate component product/product-list
+ng generate component product/product-form
+ng generate service product/product
+
+npm install zone.js
+rm -rf node_modules .angular dist package-lock.json
+npm install @angular-devkit/build-angular --save-dev
+
+npm install
+
+
 ## Development server
 
 To start a local development server, run:
@@ -57,3 +72,9 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+
+## API
+1. http://localhost:4200/products
+2. http://localhost:4200/products/create
+3. http://localhost:4200/products/id
